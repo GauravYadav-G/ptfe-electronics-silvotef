@@ -46,12 +46,12 @@ export default function ExploreGrid() {
     <section ref={root} id="explore" className="relative z-10 bg-ink py-16 md:py-24">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
-          {EXPLORE.map((c) => (
+          {EXPLORE.map((c, idx) => (
             <article
               key={c.id}
               data-card
               data-cursor="View"
-              className="group will-transform"
+              className={`group will-transform ${idx % 2 === 1 ? "lg:mt-10" : "lg:mt-0"}`}
             >
               <a href={`#${c.id}`} className="block">
                 <div className={`relative overflow-hidden bg-ink-soft ${c.ratio}`}>
