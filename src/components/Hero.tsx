@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { gsap } from "@/lib/smoothScroll";
 import { IMG } from "@/data/site";
-import { KoruField } from "./Koru";
 import { Magnetic, SplitText } from "@/lib/anim";
 
 const SLIDES = [IMG.hall, IMG.copperRed, IMG.radar, IMG.cockpit];
@@ -78,15 +77,6 @@ export default function Hero({ ready }: { ready: boolean }) {
         <div className="blueprint absolute inset-0 opacity-40" />
         <div className="grain absolute inset-0 opacity-[0.16] mix-blend-overlay" />
       </div>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={ready ? { opacity: 1 } : {}}
-        transition={{ duration: 2.4, delay: 0.4 }}
-        className="pointer-events-none absolute -top-4 left-1/2 w-[130vw] max-w-[1400px] -translate-x-1/2 text-bone/[0.07]"
-      >
-        <KoruField className="w-full" />
-      </motion.div>
 
       {/* ---- content ---- */}
       <div ref={contentRef} className="relative z-10 h-full will-transform">
