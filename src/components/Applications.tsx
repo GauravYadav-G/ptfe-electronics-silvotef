@@ -147,11 +147,11 @@ export default function Applications() {
       </div>
 
       {/* ---- sector list ---- */}
-      <div className="mx-auto max-w-[1500px] px-5 py-20 md:px-10 md:py-28">
-        <div className="flex flex-wrap items-end justify-between gap-6">
+      <div className="mx-auto max-w-[1500px] px-5 py-12 md:px-10 md:py-16">
+        <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="eyebrow text-copper/90">Sectors Supplied</span>
-            <h3 className="mt-5 display-xl text-[clamp(1.9rem,4.2vw,3.5rem)] text-bone">
+            <h3 className="mt-3 display-xl text-[clamp(1.6rem,3vw,2.4rem)] text-bone">
               Enquire by sector
             </h3>
           </div>
@@ -160,7 +160,7 @@ export default function Applications() {
           </a>
         </div>
 
-        <ul className="mt-12 border-t border-bone/12">
+        <ul className="mt-8 grid border-t border-bone/12 md:grid-cols-2 md:gap-x-10">
           {SECTORS.map(([sector, detail, tag], i) => (
             <li
               key={sector}
@@ -170,35 +170,35 @@ export default function Applications() {
             >
               <a
                 href="#enquiry"
-                className="group relative flex items-center justify-between gap-6 overflow-hidden border-b border-bone/12 py-6 md:py-7"
+                className="group relative flex items-center justify-between gap-4 overflow-hidden border-b border-bone/12 py-3.5 md:py-4"
               >
                 <span
                   className={`absolute inset-0 origin-left bg-bone/[0.045] transition-transform duration-[800ms] ease-[cubic-bezier(0.16,1,0.3,1)] ${
                     hover === i ? "scale-x-100" : "scale-x-0"
                   }`}
                 />
-                <span className="relative z-10 flex items-baseline gap-6 md:gap-10">
-                  <span className="w-12 shrink-0 font-mono text-[10px] tracking-[0.3em] text-copper/80">
+                <span className="relative z-10 flex min-w-0 items-baseline gap-3.5 md:gap-5">
+                  <span className="w-7 shrink-0 font-mono text-[10px] tracking-[0.24em] text-copper/80">
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span
-                    className={`font-display text-[clamp(1.3rem,3vw,2.3rem)] font-light leading-tight transition-all duration-700 ${
-                      hover === i ? "translate-x-2 text-bone" : "text-bone/80"
-                    }`}
-                  >
-                    {sector}
+                  <span className="min-w-0">
+                    <span
+                      className={`block truncate font-display text-[clamp(1.02rem,1.45vw,1.25rem)] font-light leading-snug transition-all duration-700 ${
+                        hover === i ? "translate-x-1.5 text-bone" : "text-bone/85"
+                      }`}
+                    >
+                      {sector}
+                    </span>
+                    <span className="mt-0.5 block truncate font-mono text-[9.5px] tracking-[0.12em] text-bone/40">
+                      {detail}
+                    </span>
                   </span>
                 </span>
-                <span className="relative z-10 flex shrink-0 items-center gap-5">
-                  <span className="hidden font-mono text-[10px] tracking-[0.16em] text-bone/40 md:block">
-                    {detail}
-                  </span>
-                  <span className="flex items-center gap-3 border border-bone/25 px-4 py-2 transition-colors duration-500 group-hover:border-copper/80">
-                    <span className="eyebrow text-bone/70">{tag}</span>
-                    <svg width="11" height="11" viewBox="0 0 12 12" fill="none" className="text-copper">
-                      <path d="M1 11L11 1M11 1H4M11 1v7" stroke="currentColor" strokeWidth="1.1" />
-                    </svg>
-                  </span>
+                <span className="relative z-10 flex shrink-0 items-center gap-2 border border-bone/20 px-2.5 py-1.5 transition-colors duration-500 group-hover:border-copper/80">
+                  <span className="eyebrow text-[9px] text-bone/70">{tag}</span>
+                  <svg width="10" height="10" viewBox="0 0 12 12" fill="none" className="text-copper">
+                    <path d="M1 11L11 1M11 1H4M11 1v7" stroke="currentColor" strokeWidth="1.1" />
+                  </svg>
                 </span>
               </a>
             </li>
