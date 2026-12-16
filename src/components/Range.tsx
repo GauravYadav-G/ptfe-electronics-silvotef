@@ -101,7 +101,7 @@ export default function Range() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />
                   <span className="absolute left-4 top-4 font-mono text-5xl font-light text-bone/25">
-                    0{i + 1}
+                    {String(i + 1).padStart(2, "0")}
                   </span>
                   <span className="mono-label absolute bottom-4 left-4 text-copper/90">{p.code}</span>
                 </div>

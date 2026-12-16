@@ -74,7 +74,7 @@ export default function Hero({ ready }: { ready: boolean }) {
           </AnimatePresence>
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/55 to-ink" />
-        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_120%,rgba(201,131,67,0.18),transparent_62%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_120%,rgba(29,99,196,0.24),transparent_62%)]" />
         <div className="blueprint absolute inset-0 opacity-40" />
         <div className="grain absolute inset-0 opacity-[0.16] mix-blend-overlay" />
       </div>
@@ -127,7 +127,7 @@ export default function Hero({ ready }: { ready: boolean }) {
               initial={{ opacity: 0, y: 18 }}
               animate={ready ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 1.2, ease: EASE, delay: 1.2 }}
-              className="mt-10 flex flex-wrap items-center gap-4"
+              className="mt-10 flex flex-wrap items-center gap-6"
             >
               <Magnetic strength={0.3}>
                 <a

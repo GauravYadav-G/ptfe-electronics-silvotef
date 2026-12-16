@@ -102,7 +102,7 @@ export default function Applications() {
               <SplitText text="once it works" as="span" className="block italic text-bone/85" />
             </h2>
             <p className="mx-auto mt-8 max-w-lg font-sans text-[14.5px] font-light leading-[1.9] text-bone/65">
-              From defense electronics, radar, satellites and missiles to nuclear power systems,
+              From defence electronics, radar, satellites and missiles to nuclear power systems,
               railway signalling, industrial heaters, furnaces, steel and cement plants — engineered
               for critical, high-temperature and limited-space environments.
             </p>
@@ -126,11 +126,11 @@ export default function Applications() {
 
       {/* ---- stats ---- */}
       <div className="border-y border-bone/10 bg-ink-soft">
-        <div className="mx-auto grid max-w-[1500px] grid-cols-2 divide-x divide-bone/10 px-5 md:grid-cols-4 md:px-10">
+        <div className="mx-auto grid max-w-[1500px] grid-cols-2 px-5 md:grid-cols-4 md:divide-x md:divide-bone/10 md:px-10">
           {STATS.map((s, i) => (
             <div
               key={s.label}
-              className={`px-4 py-10 md:px-8 md:py-14 ${
+              className={`px-4 py-10 odd:border-r odd:border-bone/10 md:px-8 md:py-14 md:odd:border-r-0 ${
                 i > 1 ? "border-t border-bone/10 md:border-t-0" : ""
               }`}
             >
@@ -179,7 +179,7 @@ export default function Applications() {
                 />
                 <span className="relative z-10 flex items-baseline gap-6 md:gap-10">
                   <span className="w-12 shrink-0 font-mono text-[10px] tracking-[0.3em] text-copper/80">
-                    0{i + 1}
+                    {String(i + 1).padStart(2, "0")}
                   </span>
                   <span
                     className={`font-display text-[clamp(1.3rem,3vw,2.3rem)] font-light leading-tight transition-all duration-700 ${
@@ -211,7 +211,7 @@ export default function Applications() {
           <img src={SECTORS[hover][3]} alt="" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-transparent" />
           <span className="mono-label absolute bottom-4 left-4 text-bone/80">
-            0{hover + 1} · {SECTORS[hover][0]}
+            {String(hover + 1).padStart(2, "0")} · {SECTORS[hover][0]}
           </span>
         </div>
       )}

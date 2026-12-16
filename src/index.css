@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  /* ---- surfaces ---- */
-  --color-ink: #08090b;
-  --color-ink-soft: #0e1013;
-  --color-ink-line: #1e2126;
+  /* ---- surfaces (deep obsidian-navy matching official logo) ---- */
+  --color-ink: #060912;
+  --color-ink-soft: #0b101d;
+  --color-ink-line: #182238;
 
-  /* ---- text ---- */
-  --color-bone: #e9e7e2;
-  --color-bone-dim: #9aa0a6;
+  /* ---- text (crisp silver-white & slate) ---- */
+  --color-bone: #eef2f7;
+  --color-bone-dim: #94a3b8;
 
-  /* ---- accents (copper conductor / high-frequency) ---- */
-  --color-gold: #c98343;
-  --color-wine: #7a4416;
-  --color-sea: #3fd0c1;
-  --color-copper: #c98343;
-  --color-volt: #3fd0c1;
-  --color-steel: #7f8a94;
+  /* ---- accents (Silvotef cobalt blue & platinum from official logo) ---- */
+  --color-gold: #60a5fa;
+  --color-wine: #1652a8;
+  --color-sea: #38bdf8;
+  --color-copper: #3b82f6;
+  --color-volt: #38bdf8;
+  --color-steel: #7c8ba1;
 
   --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;

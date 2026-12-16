@@ -248,17 +248,17 @@ export const APPROVALS = [
 ];
 
 export const SECTORS = [
-  ["Defense Electronics & Radar", "Radar applications, satellites and missiles", "CATALOGUE", IMG.radar],
-  ["Defence, Marine & Aerospace OEMs", "Naval vessels, aircrafts and avionics looms", "CATALOGUE", IMG.sectorNaval],
-  ["Railway Signaling & Lighting", "Trackside signalling, coach lighting and control", "CATALOGUE", IMG.sectorRailway],
-  ["High Precision Electrical Equipments", "Tight-tolerance instrumentation and control panels", "CATALOGUE", IMG.automation],
+  ["Defence Electronics & Radar", "Radar applications, satellites and missiles", "CATALOGUE", IMG.radar],
+  ["Defence, Marine & Aerospace OEMs", "Naval vessels, aircraft and avionics looms", "CATALOGUE", IMG.sectorNaval],
+  ["Railway Signalling & Lighting", "Trackside signalling, coach lighting and control", "CATALOGUE", IMG.sectorRailway],
+  ["High-Precision Electrical Equipment", "Tight-tolerance instrumentation and control panels", "CATALOGUE", IMG.automation],
   ["Limited Space & High Current", "Compact routing with high thermal & current capacity", "CATALOGUE", IMG.copperBlue],
-  ["Nuclear Power Systems", "Reactor control equipments and safety instrumentation", "CATALOGUE", IMG.sectorNuclear],
+  ["Nuclear Power Systems", "Reactor control equipment and safety instrumentation", "CATALOGUE", IMG.sectorNuclear],
   ["Radio & Microwave Communication", "Low-loss RF coaxial and high-frequency feeds", "CATALOGUE", IMG.sectorRadio],
   ["Excavators, Lifts & Performance Auto", "Heavy machinery, traction and high-performance vehicles", "CATALOGUE", IMG.cnc],
   ["Industrial Heaters & High Temp", "Thermal elements and extreme heat zones", "CATALOGUE", IMG.mill],
   ["Sensors, Transducers & Flow Meters", "Temperature sensors, RTD and thermocouple leads", "CATALOGUE", IMG.thermocouple],
-  ["Power-Stations, UPS & Transformers", "Power supply instruments, inverters and switchgear", "CATALOGUE", IMG.sectorSubstation],
+  ["Power Stations, UPS & Transformers", "Power supply instruments, inverters and switchgear", "CATALOGUE", IMG.sectorSubstation],
   ["Furnace, Oven, Steel & Cement Plants", "Fire-proof wiring and wire harnesses up to 1500 °C", "CATALOGUE", IMG.cockpitTwo],
 ];
 
