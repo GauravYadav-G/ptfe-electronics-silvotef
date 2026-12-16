@@ -65,7 +65,7 @@ export default function Manifesto() {
   const words = TEXT.split(" ");
 
   return (
-    <section ref={root} className="relative bg-ink py-28 md:py-44">
+    <section ref={root} className="relative bg-ink py-16 md:py-24">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-2">

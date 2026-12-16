@@ -43,7 +43,7 @@ export default function ExploreGrid() {
   }, []);
 
   return (
-    <section ref={root} id="explore" className="relative z-10 bg-ink py-16 md:py-24">
+    <section ref={root} id="explore" className="relative z-10 bg-ink py-10 md:py-14">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
           {EXPLORE.map((c, idx) => (

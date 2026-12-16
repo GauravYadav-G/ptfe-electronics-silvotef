@@ -71,7 +71,7 @@ export default function Story() {
   const chapter = CHAPTERS[active];
 
   return (
-    <section ref={root} id="story" className="relative bg-ink py-24 md:py-36">
+    <section ref={root} id="story" className="relative bg-ink py-14 md:py-20">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>
@@ -90,7 +90,7 @@ export default function Story() {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-14 md:mt-28 md:grid-cols-12 md:gap-10">
+        <div className="mt-10 grid gap-10 md:mt-14 md:grid-cols-12 md:gap-10">
           <div className="md:col-span-5 lg:col-span-4">
             <div className="md:sticky md:top-28">
               <div className="relative aspect-[4/5] overflow-hidden bg-ink-soft">
