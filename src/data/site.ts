@@ -61,8 +61,8 @@ export const EXPLORE = [
     copy: "Dedicated lab · Test reports on record",
     image: IMG.automation,
     span: "col-span-6 md:col-span-4 md:col-start-5 lg:col-span-3 lg:col-start-5",
-    ratio: "aspect-[16/11]",
-    offset: "md:-mt-6",
+    ratio: "aspect-[4/3]",
+    offset: "",
   },
   {
     id: "applications",

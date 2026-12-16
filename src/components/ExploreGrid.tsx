@@ -43,15 +43,15 @@ export default function ExploreGrid() {
   }, []);
 
   return (
-    <section ref={root} id="explore" className="relative z-10 bg-ink pt-20 pb-24 md:pt-28 md:pb-40">
+    <section ref={root} id="explore" className="relative z-10 bg-ink py-16 md:py-24">
       <div className="mx-auto max-w-[1500px] px-5 md:px-10">
-        <div className="grid grid-cols-6 gap-x-5 gap-y-16 md:grid-cols-12 md:gap-y-24">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
           {EXPLORE.map((c) => (
             <article
               key={c.id}
               data-card
               data-cursor="View"
-              className={`group col-span-6 ${c.span} ${c.offset} will-transform`}
+              className="group will-transform"
             >
               <a href={`#${c.id}`} className="block">
                 <div className={`relative overflow-hidden bg-ink-soft ${c.ratio}`}>
@@ -64,7 +64,7 @@ export default function ExploreGrid() {
                   <div className="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-transparent" />
                   <div className="absolute inset-0 border border-bone/10 transition-colors duration-700 group-hover:border-copper/50" />
 
-                  <span className="eyebrow absolute left-4 top-4 text-bone/75 mix-blend-difference">
+                  <span className="eyebrow absolute left-3.5 top-3.5 bg-ink/75 px-2.5 py-1 text-bone/90 backdrop-blur-sm">
                     {c.kicker}
                   </span>
 
